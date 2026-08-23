@@ -2,6 +2,8 @@
 
 Hello World in all existing Programming Languages.
 
+If you enjoy the project, Don't just fork it, ⭐ it as well.
+
 ---
 Thanks to all the Contributors who are helping this repo be better.
 
